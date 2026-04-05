@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5-masala</title>
+</head>
+<body>
+    <h1>Quiz test &#128526;</h1>
+    <p>Malumotlaringizni kiriting: &#129312</p>
+
+    <form action="/action_page.php">
+        <div>
+            <label for="fname">Fiest name:</label>
+            <input type="text" id="fname" name="fname" placeholder="First name"><br><br>
+            <label for="lname">Last name:</label>
+            <input type="text" id="lname" name="lname" placeholder="Last name"><br><br>
+            <label for="age">Age:</label>
+            <input type="number" min="0" max="100" id="age" name="age"><br><br>
+            <input type="submit" value="Start">
+        </div>
+        
+        <div>
+            <h2>Questions &#129300</h2>
+            <div>
+                <p>1. Rasmdagi futbolchi kim?</p>
+                <img src="./Lionel-Messi-2018.webp" width="200" alt="Leonel Messi"><br><br>
+                <input type="radio" id="ranaldo" name="futbolchi" value="ranaldo">
+                <label for="ranaldo">Cristiano Ronaldo</label>
+                <input type="radio" id="messi" name="futbolchi" value="messi">
+                <label for="messi">Leonel Messi</label>
+            </div><br>
+
+            <div>
+                <p>2. Alisher Navoiy qachon tug'ilgan? &#128116</p>
+                <label for="birthday">Birthday:</label>
+                <input type="date" id="birthday" value="birthday" >
+            </div><br>
+
+            <div>
+                <p><ins>HTML</ins> da tag chiziq qaysi teglar yordamida qo'yiladi?</p>
+                <span>Tanlang:</span>
+                <input type="checkbox" id="tag1" name="tag1" value="tag1">
+                <label for="tag1">ins</label>
+                <input type="checkbox" id="tag2" name="tag2" value="tag2">
+                <label for="tag2">del</label>
+                <input type="checkbox" id="tag3" name="tag3" value="tag3">
+                <label for="tag3">s</label>
+                <input type="checkbox" id="tag4" name="tag4" value="tag4">
+                <label for="tag4">u</label> 
+            </div><br>
+
+            <div>
+                <label for="Comment">Comments:</label><br><br>
+                <textarea name="Comment" id="Comment" placeholder="Savollar haqida fikr bildiring..." rows="10" cols="40"></textarea>
+            </div><br>
+
+            <button>Finish</button>
+        </div>
+    </form>
+</body>
+</html> 
